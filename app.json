@@ -1,0 +1,51 @@
+{
+  "expo": {
+    "name": "Yol Takip",
+    "slug": "yol-takip",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0a0e27"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yoltakip.app",
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "Hava durumu bilgisi için konum kullanılır."
+      }
+    },
+    "android": {
+      "package": "com.yoltakip.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0a0e27"
+      },
+      "permissions": [
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "POST_NOTIFICATIONS",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Hava durumu bilgisi için konum kullanılır."
+        }
+      ]
+    ],
+    "web": {
+      "bundler": "metro"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "a6aeb308-dae0-4041-85c5-2564f3078112"
+      }
+    },
+    "owner": "salimshn"
+  }
+}
