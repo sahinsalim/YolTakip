@@ -1,0 +1,27 @@
+# Bağımlılıklar
+node_modules/
+
+# Expo
+.expo/
+dist/
+
+# Native klasörler (npx expo prebuild ile üretilir)
+android/
+ios/
+
+# Ortam ve gizli dosyalar
+.env
+.env.local
+*.keystore
+*.jks
+
+# Geçici dosyalar
+*.log
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/
